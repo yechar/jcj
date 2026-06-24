@@ -1,0 +1,99 @@
+version: '3.8'
+
+# ============ 净采集平台全栈部署 ============
+# 使用方式：
+#   1. 复制 .env.example → .env，修改生产环境配置
+#   2. docker compose up -d
+#   3. 首次部署需运行数据库初始化：docker compose exec backend node dist/database/init.js
+
+services:
+  # ---- PostgreSQL 数据库 ----
+  postgres:
+    image: postgres:15-alpine
+    container_name: jingcai_postgres
+    restart: always
+    environment:
+      POSTGRES_DB: ${DATABASE_NAME:-jingcai_saas}
+      POSTGRES_USER: ${DATABASE_USER:-postgres}
+      POSTGRES_PASSWORD: ${DATABASE_PASSWORD:-postgres}
+    ports:
+      - '5432:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - jingcai_network
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U postgres']
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ---- Redis 缓存 ----
+  redis:
+    image: redis:7-alpine
+    container_name: jingcai_redis
+    restart: always
+    command: redis-server --appendonly yes ${REDIS_PASSWORD:+--requirepass ${REDIS_PASSWORD}}
+    ports:
+      - '6379:6379'
+    volumes:
+      - redis_data:/data
+    networks:
+      - jingcai_network
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ---- 后端 NestJS 服务 ----
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: jingcai_backend
+    restart: always
+    env_file:
+      - ./backend/.env
+    environment:
+      NODE_ENV: production
+      DATABASE_HOST: postgres
+      DATABASE_PORT: 5432
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+    ports:
+      - '3000:3000'
+    volumes:
+      - uploads_data:/app/uploads
+      - backend_logs:/app/logs
+    networks:
+      - jingcai_network
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  # ---- 前端 Nginx 服务 ----
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: jingcai_frontend
+    restart: always
+    ports:
+      - '80:80'
+    networks:
+      - jingcai_network
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
+  redis_data:
+  uploads_data:
+  backend_logs:
+
+networks:
+  jingcai_network:
+    driver: bridge

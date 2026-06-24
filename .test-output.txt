@@ -1,0 +1,340 @@
+ts-jest[config] (WARN) 
+    The "ts-jest" config option "isolatedModules" is deprecated and will be removed in v30.0.0. Please use "isolatedModules: true" in D:/微末洁净仓/jcj/2026-06-23-08-56-30/backend/tsconfig.json instead, see https://www.typescriptlang.org/tsconfig/#isolatedModules
+  
+ts-jest[config] (WARN) 
+    The "ts-jest" config option "isolatedModules" is deprecated and will be removed in v30.0.0. Please use "isolatedModules: true" in D:/微末洁净仓/jcj/2026-06-23-08-56-30/backend/tsconfig.json instead, see https://www.typescriptlang.org/tsconfig/#isolatedModules
+  
+ts-jest[config] (WARN) 
+    The "ts-jest" config option "isolatedModules" is deprecated and will be removed in v30.0.0. Please use "isolatedModules: true" in D:/微末洁净仓/jcj/2026-06-23-08-56-30/backend/tsconfig.json instead, see https://www.typescriptlang.org/tsconfig/#isolatedModules
+  
+ts-jest[config] (WARN) 
+    The "ts-jest" config option "isolatedModules" is deprecated and will be removed in v30.0.0. Please use "isolatedModules: true" in D:/微末洁净仓/jcj/2026-06-23-08-56-30/backend/tsconfig.json instead, see https://www.typescriptlang.org/tsconfig/#isolatedModules
+  
+ts-jest[config] (WARN) 
+    The "ts-jest" config option "isolatedModules" is deprecated and will be removed in v30.0.0. Please use "isolatedModules: true" in D:/微末洁净仓/jcj/2026-06-23-08-56-30/backend/tsconfig.json instead, see https://www.typescriptlang.org/tsconfig/#isolatedModules
+  
+ts-jest[config] (WARN) 
+    The "ts-jest" config option "isolatedModules" is deprecated and will be removed in v30.0.0. Please use "isolatedModules: true" in D:/微末洁净仓/jcj/2026-06-23-08-56-30/backend/tsconfig.json instead, see https://www.typescriptlang.org/tsconfig/#isolatedModules
+  
+ts-jest[config] (WARN) 
+    The "ts-jest" config option "isolatedModules" is deprecated and will be removed in v30.0.0. Please use "isolatedModules: true" in D:/微末洁净仓/jcj/2026-06-23-08-56-30/backend/tsconfig.json instead, see https://www.typescriptlang.org/tsconfig/#isolatedModules
+  
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 400: 参数校验失败[39m
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 401: 用户名或密码错误[39m
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 403: 权限不足，无法访问该资源[39m
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 404: 订单不存在[39m
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 400: 字段A不能为空; 字段B格式错误[39m
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 409: 自定义错误[39m
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m未处理异常: 数据库连接失败[39m
+Error: 数据库连接失败
+    at Object.<anonymous> (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\test\http-exception.filter.test.ts:122:25)
+    at Promise.then.completed (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (<anonymous>)
+    at callAsyncCircusFn (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:121:9)
+    at _runTestsForDescribeBlock (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:121:9)
+    at run (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-runner\build\testWorker.js:106:12)
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 500: 数据库连接失败[39m
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 500: 服务器内部错误[39m
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 400: test[39m
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 400: bad[39m
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 404: not found[39m
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 403: forbidden[39m
+PASS test/tenant.guard.test.ts
+  TenantGuard - 租户上下文守卫
+    有效租户
+      √ 用户含 tenantId 应放行并注入 tenantId 到请求 (33 ms)
+    公开接口（无用户对象）
+      √ 无 user 对象应放行（登录等公开接口） (1 ms)
+      √ user 为 null 应放行 (1 ms)
+    租户信息缺失
+      √ user 无 tenantId 应抛出 UnauthorizedException (35 ms)
+      √ user.tenantId 为空字符串应抛出异常 (2 ms)
+  TenantMiddleware - 租户中间件
+    √ 应从 req.user.tenantId 提取并注入到 req.tenantId (4 ms)
+    √ 无 user 对象时不应设置 tenantId 但应继续执行 (1 ms)
+    √ user 无 tenantId 时不应设置 tenantId (2 ms)
+
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m未处理异常: generic[39m
+Error: generic
+    at Object.<anonymous> (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\test\http-exception.filter.test.ts:165:9)
+    at Promise.then.completed (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\utils.js:298:28)
+    at new Promise (<anonymous>)
+    at callAsyncCircusFn (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\utils.js:231:10)
+    at _callCircusTest (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:316:40)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at _runTest (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:252:3)
+    at _runTestsForDescribeBlock (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:126:9)
+    at _runTestsForDescribeBlock (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:121:9)
+    at _runTestsForDescribeBlock (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:121:9)
+    at run (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\run.js:71:3)
+    at runAndTransformResultsToJestFormat (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+    at jestAdapter (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+    at runTestInternal (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-runner\build\runTest.js:367:16)
+    at runTest (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-runner\build\runTest.js:444:34)
+    at Object.worker (D:\微末洁净仓\jcj\2026-06-23-08-56-30\backend\node_modules\jest-runner\build\testWorker.js:106:12)
+[31m[Nest] 14896  - [39m2026/06/23 10:30:29 [31m  ERROR[39m [38;5;3m[HttpExceptionFilter] [39m[31m[GET] /api/test -> 500: generic[39m
+PASS test/http-exception.filter.test.ts
+  HttpExceptionFilter - 全局异常过滤器
+    HttpException 异常处理
+      √ BadRequestException 应返回 400 状态码和错误消息 (43 ms)
+      √ UnauthorizedException 应返回 401 状态码 (3 ms)
+      √ ForbiddenException 应返回 403 状态码 (3 ms)
+      √ NotFoundException 应返回 404 状态码 (3 ms)
+      √ 数组消息应拼接为分号分隔字符串 (4 ms)
+      √ 自定义 HttpException 应正确提取状态码 (1 ms)
+    非 HTTP 异常处理
+      √ 普通 Error 应返回 500 状态码和错误消息 (40 ms)
+      √ 未知异常对象应返回 500 和默认消息 (2 ms)
+    统一响应格式验证
+      √ 所有异常响应都应包含 code/data/message 三个字段 (5 ms)
+      √ 所有异常响应的 data 字段都应为 null (5 ms)
+
+PASS test/roles.guard.test.ts (5.226 s)
+  RolesGuard - RBAC 角色守卫
+    角色匹配（放行）
+      √ 用户角色匹配 procurement 应放行 (35 ms)
+      √ 用户角色匹配 operations 应放行 (1 ms)
+      √ 多角色声明中匹配任一角色应放行 (2 ms)
+    无角色声明
+      √ 未声明 @Roles() 的接口应放行 (1 ms)
+    权限不足（拒绝）
+      √ 采购用户访问运营接口应拒绝 (37 ms)
+      √ 供应商用户访问采购接口应拒绝 (3 ms)
+    用户信息缺失
+      √ 用户对象为 null 应抛出 ForbiddenException (4 ms)
+      √ 用户对象无 userType 字段应抛出 ForbiddenException (2 ms)
+  Roles 装饰器与 UserRole 枚举
+    √ UserRole 枚举应包含三种用户类型 (1 ms)
+    √ ROLES_KEY 应为 "roles" (1 ms)
+
+PASS test/transform.interceptor.test.ts
+  TransformInterceptor - 统一响应格式
+    成功响应包装
+      √ 应将原始对象包装为 { code: 200, data, message: "success" } (19 ms)
+      √ 应将数组数据包装为统一格式 (5 ms)
+      √ 应将字符串数据包装为统一格式 (2 ms)
+      √ null 数据应包装为统一格式 (2 ms)
+    已是统一格式时跳过包装
+      √ 已包含 code/data/message 的对象应直接返回 (1 ms)
+      √ 成功的统一格式应保持不变 (1 ms)
+
+PASS test/crypto.util.test.ts
+  CryptoUtil - AES-256 加解密
+    encrypt / decrypt 加解密一致性
+      √ 应正确加密并解密中文字符串 (3 ms)
+      √ 应正确加密并解密英文字符串 (1 ms)
+      √ 应正确加密并解密数字字符串（银行账号） (1 ms)
+      √ 应正确加密并解密统一社会信用代码 (1 ms)
+      √ 应正确处理空字符串 (1 ms)
+      √ 应正确处理特殊字符和表情符号 (1 ms)
+      √ 应正确处理长字符串 (1 ms)
+    密文格式验证
+      √ 密文应包含 iv:encrypted 格式（冒号分隔） (2 ms)
+      √ 每次加密应生成不同的IV（密文不同） (4 ms)
+      √ IV应为32位十六进制字符串（16字节） (2 ms)
+    decrypt 异常处理
+      √ 无冒号格式的密文应抛出错误 (21 ms)
+      √ 空字符串密文应抛出错误 (2 ms)
+      √ 只有冒号的密文应抛出错误 (2 ms)
+    uuid UUID生成
+      √ 应生成有效的UUID v4格式 (2 ms)
+      √ 每次生成的UUID应不同
+    sha256 哈希
+      √ 应生成固定长度的64位十六进制哈希 (8 ms)
+      √ 相同输入应生成相同哈希（确定性） (1 ms)
+      √ 不同输入应生成不同哈希
+      √ SHA-256 已知向量验证
+      √ 空字符串哈希验证 (1 ms)
+
+PASS test/audit.util.test.ts
+  AuditUtil - 审计日志工具
+    AuditAction 枚举
+      √ 应包含所有操作类型 (8 ms)
+      √ 枚举值应为唯一字符串 (1 ms)
+    AuditResource 枚举
+      √ 应包含所有资源类型 (4 ms)
+      √ 枚举值应为唯一字符串
+    buildAuditDetail 构建审计详情
+      √ 应包含 action/resource/resourceId/timestamp 字段 (2 ms)
+      √ timestamp 应为有效的ISO 8601格式 (1 ms)
+      √ resourceId 为 null 时应正确处理 (1 ms)
+      √ extra 额外信息应合并到详情中 (2 ms)
+      √ extra 为空时应只包含基础字段 (1 ms)
+
+PASS test/tree.util.test.ts
+  TreeUtil - 树形数据构建工具
+    buildTree 构建树形结构
+      √ 应正确构建三级树形结构 (4 ms)
+      √ 空列表应返回空数组
+      √ 单根节点无子节点应正确构建 (1 ms)
+      √ parentId指向不存在的节点应作为根节点 (1 ms)
+      √ 应支持自定义字段名 (2 ms)
+    flattenTree 树形结构扁平化
+      √ 应正确将树形结构扁平化 (2 ms)
+      √ 空树扁平化应返回空数组
+      √ 单节点树扁平化应返回单元素数组 (2 ms)
+    findNodeById 查找节点
+      √ 应找到根节点 (2 ms)
+      √ 应找到深层子节点 (2 ms)
+      √ 不存在的ID应返回null (2 ms)
+      √ 空树查找应返回null (1 ms)
+    getAllNodeIds 获取所有节点ID
+      √ 应返回树中所有节点的ID列表 (1 ms)
+      √ 空树应返回空数组 (1 ms)
+
+PASS test/matcher.util.test.ts
+  Excel 双轨匹配算法 - matchProducts
+    轨道1：精确匹配
+      √ 品名+规格+厂家完全一致应精确匹配 (7 ms)
+      √ 多行精确匹配应全部命中 (1 ms)
+      √ 品名不同应不精确匹配 (2 ms)
+      √ 规格不同应不精确匹配 (1 ms)
+      √ 厂家不同应不精确匹配
+    轨道2：模糊匹配
+      √ 品名包含关系应进入模糊匹配 (1 ms)
+      √ 厂家包含关系应进入模糊匹配 (2 ms)
+      √ 模糊匹配候选应按相似度降序排列 (2 ms)
+      √ 模糊匹配候选最多返回5个 (2 ms)
+    未匹配处理
+      √ 完全无关联的商品应进入unmatched (1 ms)
+      √ 空商品库所有行应未匹配 (1 ms)
+    混合场景
+      √ 多行数据应分别匹配到不同轨道 (1 ms)
+      √ 空行列表应返回空结果 (1 ms)
+      √ 应保留原始行数据中的数量和单位 (1 ms)
+
+PASS test/pagination.dto.test.ts
+  PaginationDto - 分页查询基类
+    默认值
+      √ page 默认值应为 1 (2 ms)
+      √ size 默认值应为 20
+      √ sortOrder 默认值应为 DESC (1 ms)
+    offset 偏移量计算
+      √ 第1页每页20条 offset=0 (1 ms)
+      √ 第2页每页20条 offset=20
+      √ 第3页每页50条 offset=100
+      √ 第10页每页15条 offset=135 (1 ms)
+  buildPageResult - 分页结果构建
+    √ 应正确构建分页结果 (3 ms)
+    √ totalPages 应正确计算（整除） (1 ms)
+    √ totalPages 应正确计算（有余数向上取整） (1 ms)
+    √ 空列表 total=0 时 totalPages 应为 0 (1 ms)
+    √ size 大于 total 时 totalPages 应为 1
+    √ 应保留 list 中的对象引用 (1 ms)
+    √ PageResult 接口应包含所有必要字段 (2 ms)
+
+PASS test/catalog.service.test.ts (7.348 s)
+  CatalogService - 目录管理
+    createCategory - 创建分类（物化路径）
+      √ 根分类（无 parentId）的物化路径应为 "uuid." (36 ms)
+      √ 子分类的物化路径应继承父分类路径 (2 ms)
+      √ 三级分类物化路径应包含完整祖先链 (2 ms)
+      √ 父分类不存在应抛出 NotFoundException (38 ms)
+      √ 默认 sortOrder 应为 0 (5 ms)
+    updateCategory - 更新分类
+      √ 应正确更新分类名称 (1 ms)
+      √ 应正确更新排序 (1 ms)
+      √ 分类不存在应抛出 NotFoundException (1 ms)
+    getAttributeTemplate - 获取属性模板
+      √ 应返回分类关联的属性模板 (2 ms)
+      √ 无属性模板时应返回 null (1 ms)
+    createAttributeTemplate - 创建属性模板
+      √ 应创建属性模板并关联三级分类 (1 ms)
+      √ 应删除旧模板再创建新模板（一对一关系） (2 ms)
+      √ 分类不存在应抛出 NotFoundException (2 ms)
+    getCategoryById - 获取分类
+      √ 应返回存在的分类 (1 ms)
+      √ 分类不存在应抛出 NotFoundException (2 ms)
+    三级分类级联结构验证
+      √ 一级→二级→三级层级关系应正确 (2 ms)
+      √ 物化路径格式应为 "uuid1.uuid2.uuid3." (1 ms)
+
+PASS test/pricing.service.test.ts (8.221 s)
+  PricingService - 批量改价与调价审批
+    AdjustmentStatus 枚举
+      √ 应包含所有状态值 (21 ms)
+      √ 状态流转路径应为 pending → approved / rejected → effective (1 ms)
+    batchSubmit - 批量提交改价
+      √ 应生成 pending 状态的调价单 (6 ms)
+      √ 应支持自定义 batchId (1 ms)
+      √ 应记录旧价格 oldPrice (1 ms)
+      √ 商品不存在应抛出 NotFoundException (34 ms)
+      √ 非商品所有者改价应抛出 BadRequestException (2 ms)
+      √ 生效日期早于今天应抛出 BadRequestException (2 ms)
+      √ 批量提交多个商品应返回正确的 count (3 ms)
+    reviewAdjustment - 审核调价单
+      √ pending 状态审核通过（approved）且生效日期<=今天应同步价格并变 effective (2 ms)
+      √ 审核通过但生效日期在未来应保持 approved 状态 (1 ms)
+      √ 审核拒绝（rejected）应保持 rejected 状态 (1 ms)
+      √ 已审核的调价单再次审核应抛出 BadRequestException (2 ms)
+      √ 调价单不存在应抛出 NotFoundException (1 ms)
+      √ 审核应记录审核人和审核时间 (1 ms)
+    batchReview - 批量审核
+      √ 应跳过不存在的调价单 (1 ms)
+      √ 应跳过已审核的调价单 (1 ms)
+      √ 成功审核的调价单应计入 count (1 ms)
+
+PASS test/procurement.service.test.ts (8.24 s)
+  采购订单状态机
+    OrderStatus 枚举完整性
+      √ 应包含所有状态值 (18 ms)
+      √ 状态流转路径应为 pending_payment → pending_review → pending_fulfillment → shipped → completed (1 ms)
+      √ 取消状态 cancelled 应独立于正常流转 (1 ms)
+  ProcurementService - 订单状态流转逻辑
+    updateOrderStatus - 更新订单状态
+      √ 应正确更新订单状态为 pending_review (5 ms)
+      √ 订单不存在应抛出 NotFoundException (25 ms)
+      √ 应正确更新为 shipped 状态 (1 ms)
+      √ 应正确更新为 cancelled 状态
+    confirmReceipt - 确认收货
+      √ shipped 状态应成功确认收货变为 completed
+      √ 非 shipped 状态应抛出 BadRequestException (1 ms)
+      √ pending_review 状态不能确认收货 (2 ms)
+      √ pending_fulfillment 状态不能确认收货 (2 ms)
+      √ completed 状态不能再次确认收货 (1 ms)
+      √ 订单不存在应抛出 NotFoundException (1 ms)
+    createOrder - 创建采购订单
+      √ 应创建状态为 pending_payment 的订单 (1 ms)
+      √ 应正确计算订单总金额 (1 ms)
+      √ 商品不存在应抛出 NotFoundException (1 ms)
+      √ 订单编号应包含日期前缀 PO + YYYYMMDD (1 ms)
+    getOrderById - 获取订单详情
+      √ 应返回含明细的订单
+      √ 订单不存在应抛出 NotFoundException (1 ms)
+
+PASS test/auth.service.test.ts (9.195 s)
+  AuthService - 认证服务
+    login - 用户登录
+      √ 正确用户名密码应成功登录并返回 Token (342 ms)
+      √ 用户不存在应抛出 UnauthorizedException (23 ms)
+      √ 密码错误应抛出 UnauthorizedException (257 ms)
+      √ 账号被禁用应抛出 UnauthorizedException (104 ms)
+      √ JWT payload 应包含 userId/tenantId/userType/username/permissions (198 ms)
+      √ refreshToken 应使用更长的过期时间 (176 ms)
+    refreshToken - 刷新Token
+      √ 有效的 refreshToken 应返回新的 accessToken (1 ms)
+      √ 无效的 refreshToken 应抛出 UnauthorizedException (4 ms)
+      √ 用户不存在应抛出 UnauthorizedException (1 ms)
+      √ 用户被禁用应抛出 UnauthorizedException (1 ms)
+    getProfile - 获取用户信息
+      √ 应返回用户信息和权限列表
+      √ 用户不存在应抛出 NotFoundException (1 ms)
+    权限加载逻辑
+      √ 无角色分配的用户应返回空权限数组 (167 ms)
+      √ 有角色分配的用户应返回去重后的权限列表 (164 ms)
+
+Test Suites: 13 passed, 13 total
+Tests:       173 passed, 173 total
+Snapshots:   0 total
+Time:        11.379 s
+Ran all test suites.
